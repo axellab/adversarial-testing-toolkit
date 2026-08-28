@@ -1,7 +1,7 @@
-# Marker written by the SessionStart hook into a consuming project (not this repo, but
-# harmless to ignore here too).
-.claude/.adversarial-testing-root
-.claude/state/
+# Local dev-mode loading of the plugin (junctions to agents/skills + a hook settings.json).
+# The plugin distribution uses agents/, skills/ and hooks/ at the root — nothing under
+# .claude/ ships. Ignore the whole thing so local dev setup never pollutes the repo.
+.claude/
 
 # Generated audit outputs (File channel).
 reports/
